@@ -307,7 +307,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="car" occluded="0" z_order="0" xtl="582.55" ytl="372.08" xbr="613.93" ybr="396.97">
+    <box label="car" occluded="1" z_order="0" xtl="582.55" ytl="372.08" xbr="613.93" ybr="396.97">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -377,7 +377,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="car" occluded="0" z_order="0" xtl="634.64" ytl="375.94" xbr="682.15" ybr="424.83">
+    <box label="car" occluded="1" z_order="0" xtl="634.64" ytl="375.94" xbr="682.15" ybr="424.83">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -389,7 +389,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="car" occluded="0" z_order="0" xtl="665.83" ytl="371.7" xbr="694.18" ybr="409.32">
+    <box label="car" occluded="1" z_order="0" xtl="665.83" ytl="371.7" xbr="694.18" ybr="409.32">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -405,7 +405,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="car" occluded="0" z_order="0" xtl="0.26" ytl="234.96" xbr="96.01" ybr="406.6">
+    <box label="car" occluded="1" z_order="0" xtl="0.26" ytl="234.96" xbr="96.01" ybr="406.6">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -423,7 +423,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="person" occluded="1" z_order="0" xtl="503.89" ytl="504.98" xbr="522.52" ybr="545.07">
+    <box label="person" occluded="0" z_order="0" xtl="503.89" ytl="504.98" xbr="522.52" ybr="545.07">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -439,7 +439,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="person" occluded="1" z_order="0" xtl="390.47" ytl="504.07" xbr="409.0" ybr="536.42">
+    <box label="person" occluded="0" z_order="0" xtl="390.47" ytl="504.07" xbr="409.0" ybr="536.42">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -463,7 +463,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="bus" occluded="0" z_order="0" xtl="670.07" ytl="382.0" xbr="993.68" ybr="623.12">
+    <box label="bus" occluded="1" z_order="0" xtl="670.07" ytl="382.0" xbr="993.68" ybr="623.12">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -529,7 +529,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="bus" occluded="0" z_order="0" xtl="0.83" ytl="91.51" xbr="459.12" ybr="659.33">
+    <box label="bus" occluded="1" z_order="0" xtl="0.83" ytl="91.51" xbr="459.12" ybr="659.33">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -603,7 +603,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="bus" occluded="0" z_order="0" xtl="600.9" ytl="363.55" xbr="886.24" ybr="662.54">
+    <box label="bus" occluded="1" z_order="0" xtl="600.9" ytl="363.55" xbr="886.24" ybr="662.54">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
@@ -669,7 +669,7 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="bus" occluded="0" z_order="0" xtl="698.1" ytl="259.47" xbr="895.27" ybr="447.06">
+    <box label="bus" occluded="1" z_order="0" xtl="698.1" ytl="259.47" xbr="895.27" ybr="447.06">
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
